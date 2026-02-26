@@ -1,0 +1,48 @@
+body {
+    background-color: lightblue;
+    color: navy;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    color: darkred;
+    text-shadow: 2px 2px black;
+    
+}
+img{
+    max-width: 50%;
+    border: 3px solid navy;
+    padding: 4px;
+    background-color: white;
+}
+
+
+a{
+    color: red;
+    text-decoration: none;
+}
+a:hover {
+    color: darkred;
+    text-decoration: underline;
+}   
+table {
+    width: 60%;
+    border-collapse: collapse;
+    background-color: thistle;
+    margin: 40xp;
+    padding: 10px;
+    border-colapse: collapse;
+}
+    th, td {
+       border: 2px solid grey;
+    padding: 20px 5px 10px 15px; /* TRBL */
+}
+
+tr:nth-child(even) {
+    background-color: lightgray;
+}
+tr:hover {
+    background-color: lightyellow;
+}
